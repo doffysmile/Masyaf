@@ -1,0 +1,22 @@
+# Ambiente virtual Python
+.venv/
+__pycache__/
+
+# Arquivos temporários do Jupyter
+.ipynb_checkpoints/
+
+# Artefatos de compilação do Maven
+target/
+*.class
+*.log
+
+# Configurações locais das IDEs
+.idea/
+.vscode/
+*.iml
+
+# Arquivos de configuração sensíveis
+.env
+.env.*
+!.env.example
+database.properties
