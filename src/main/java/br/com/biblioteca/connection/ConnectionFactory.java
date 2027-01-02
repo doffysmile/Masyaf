@@ -12,7 +12,7 @@ public final class ConnectionFactory{
 
     private ConnectionFactory(){
     }
- //Método para obter a conexão com o banco de dados
+    //Método para obter a conexão com o banco de dados
     public static Connection getConnection() throws SQLException{
         return DriverManager.getConnection(URL, USER, PASSWORD);
     }
